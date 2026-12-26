@@ -1,0 +1,7 @@
+-r requirements.in
+pytest==9.2.0
+pytest-socket==0.8.1
+types-requests==2.33.0.20261030
+mypy==2.5.0
+ruff==0.17.8
+pip-audit==2.10.1
